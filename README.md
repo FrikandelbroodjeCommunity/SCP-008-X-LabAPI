@@ -1,5 +1,5 @@
 [![GitHub release](https://flat.badgen.net/github/release/FrikandelbroodjeCommunity/SCP-008-X-LabAPI/)](https://github.com/FrikandelbroodjeCommunity/SCP-008-X-LabAPI/releases/latest)
-[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v1.1.4)](https://github.com/northwood-studios/LabAPI)
+[![LabAPI Version](https://flat.badgen.net/static/LabAPI%20Version/v2.0.0)](https://github.com/northwood-studios/LabAPI)
 [![Original](https://flat.badgen.net/static/Original/DGvagabond?icon=github)](https://github.com/DGvagabond/SCP-008-X)
 [![License](https://flat.badgen.net/github/license/FrikandelbroodjeCommunity/SCP-008-X-LabAPI/)](https://github.com/FrikandelbroodjeCommunity/SCP-008-X-LabAPI/blob/master/LICENSE)
 

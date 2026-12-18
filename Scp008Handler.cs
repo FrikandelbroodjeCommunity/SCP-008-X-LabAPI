@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Linq;
 using CustomPlayerEffects;
+using InventorySystem.Items;
 using LabApi.Features.Console;
 using LabApi.Features.Wrappers;
 using PlayerRoles;

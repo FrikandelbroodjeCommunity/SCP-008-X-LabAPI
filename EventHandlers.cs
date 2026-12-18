@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System;
+using InventorySystem.Items;
 using LabApi.Events.Arguments.PlayerEvents;
 using LabApi.Events.Arguments.Scp049Events;
 using LabApi.Events.Arguments.ServerEvents;
@@ -65,11 +66,11 @@ namespace SCP008X
                 {
                     if (string.IsNullOrEmpty(Config.AnnouncementSubtitles))
                     {
-                        LabApi.Features.Wrappers.Cassie.Message(Config.Announcement);
+                        Announcer.Message(Config.Announcement);
                     }
                     else
                     {
-                        LabApi.Features.Wrappers.Cassie.Message(Config.Announcement,
+                        Announcer.Message(Config.Announcement,
                             customSubtitles: Config.AnnouncementSubtitles);
                     }
 
